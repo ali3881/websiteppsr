@@ -1,0 +1,10 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# API routing - route all /api requests to the Laravel public/index.php
+RewriteRule ^api/(.*)$ /api/public/index.php [QSA,L]
+
+# Handle frontend routes for SPA
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /index.html [L,QSA]

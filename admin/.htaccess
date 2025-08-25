@@ -1,0 +1,21 @@
+
+RewriteEngine on
+# Dashboard --------------------------------------------------------
+RewriteRule ^dashboard$ index.php?page=Dashboard&page=Dashboard [QSA,NC,L]
+# ----------------------------------------------------
+#Password_setting--------------------------------------
+RewriteRule ^passwordsetting$ index.php?page=Password_setting&page=Password_setting [QSA,NC,L]
+#-----------------------------------------------------
+#Profile_setting-----------------------------------------------
+RewriteRule ^profile-setting$ index.php?page=Profile_setting&page=Profile_setting [QSA,NC,L]
+# ---------------------------------------------------
+#Logout-----------------------------------------------
+RewriteRule ^log-out$ index.php?page=Logout&page=Logout [QSA,NC,L]
+RewriteRule ^user$ index.php?page=User&page=User [QSA,NC,L]
+# ---------------------------------------------------
+#Users--------------------------------------
+RewriteRule ^users$ index.php?page=Users&page=Users [QSA,NC,L]
+#-----------------------------------------------------
+
+
+php_flag output_buffering on

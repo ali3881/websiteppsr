@@ -1,0 +1,20 @@
+[21-May-2025 18:37:44 UTC] PHP Warning:  Undefined variable $conn in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:37:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ppsrsecuritychec/public_html/admin/users.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:53 UTC] PHP Warning:  Undefined variable $conn in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ppsrsecuritychec/public_html/admin/users.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:55 UTC] PHP Warning:  Undefined variable $conn in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ppsrsecuritychec/public_html/admin/users.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:56 UTC] PHP Warning:  Undefined variable $conn in /home/ppsrsecuritychec/public_html/admin/users.php on line 45
+[21-May-2025 18:50:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ppsrsecuritychec/public_html/admin/users.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/ppsrsecuritychec/public_html/admin/users.php on line 45

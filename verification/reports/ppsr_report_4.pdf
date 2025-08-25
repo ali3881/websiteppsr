@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>PPSR Vehicle Security Check Report</title>
+            <style>
+                body {
+                    font-family: "Helvetica", "Arial", sans-serif;
+                    line-height: 1.6;
+                    color: #333;
+                    margin: 0;
+                    padding: 0;
+                    background-color: #fff;
+                }
+                .report-container {
+                    max-width: 800px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    background: #fff;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                }
+                .report-header {
+                    text-align: center;
+                    padding-bottom: 20px;
+                    border-bottom: 2px solid #0056b3;
+                    margin-bottom: 30px;
+                }
+                .report-logo {
+                    max-width: 200px;
+                    margin-bottom: 15px;
+                }
+                .report-title {
+                    font-size: 24px;
+                    font-weight: bold;
+                    color: #0056b3;
+                    margin: 0 0 10px 0;
+                }
+                .report-subtitle {
+                    font-size: 16px;
+                    color: #666;
+                    margin: 0 0 5px 0;
+                }
+                .report-date {
+                    font-size: 14px;
+                    color: #666;
+                }
+                .report-section {
+                    margin-bottom: 30px;
+                }
+                .section-title {
+                    font-size: 18px;
+                    font-weight: bold;
+                    color: #0056b3;
+                    padding-bottom: 5px;
+                    border-bottom: 1px solid #ddd;
+                    margin-bottom: 15px;
+                }
+                .data-table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin-bottom: 20px;
+                }
+                .data-table th {
+                    background-color: #f5f5f5;
+                    text-align: left;
+                    padding: 10px;
+                    border: 1px solid #ddd;
+                    font-weight: bold;
+                }
+                .data-table td {
+                    padding: 10px;
+                    border: 1px solid #ddd;
+                }
+                .data-row {
+                    display: flex;
+                    margin-bottom: 8px;
+                }
+                .data-label {
+                    width: 200px;
+                    font-weight: bold;
+                }
+                .data-value {
+                    flex: 1;
+                }
+                .status-registered {
+                    color: #28a745;
+                    font-weight: bold;
+                }
+                .status-unregistered {
+                    color: #dc3545;
+                    font-weight: bold;
+                }
+                .status-current {
+                    color: #28a745;
+                    font-weight: bold;
+                }
+                .status-expired {
+                    color: #dc3545;
+                    font-weight: bold;
+                }
+                .report-footer {
+                    margin-top: 40px;
+                    padding-top: 20px;
+                    border-top: 1px solid #ddd;
+                    font-size: 12px;
+                    color: #666;
+                    text-align: center;
+                }
+                .disclaimer {
+                    font-size: 11px;
+                    color: #999;
+                    margin-top: 20px;
+                    padding: 10px;
+                    background-color: #f9f9f9;
+                    border: 1px solid #eee;
+                }
+                .watermark {
+                    position: fixed;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%) rotate(-45deg);
+                    font-size: 100px;
+                    color: rgba(0,0,0,0.03);
+                    z-index: -1;
+                    pointer-events: none;
+                }
+                @media print {
+                    body {
+                        background-color: #fff;
+                    }
+                    .report-container {
+                        box-shadow: none;
+                        padding: 0;
+                    }
+                    .no-print {
+                        display: none;
+                    }
+                }
+            </style>
+        </head>
+        <body>
+            <div class="watermark">PPSR SECURITY CHECK</div>
+            <div class="report-container">
+                <div class="report-header">
+                    <h1 class="report-title">PPSR Vehicle Security Check Report</h1>
+                    <p class="report-subtitle">Personal Property Securities Register</p>
+                    <p class="report-date">Report generated on: 08 May 2025, 06:53:43 AM</p>
+                </div>
+                
+                <div class="report-section">
+                    <h2 class="section-title">Search Information</h2>
+                    <div class="data-row">
+                        <div class="data-label">Search Reference:</div>
+                        <div class="data-value">4</div>
+                    </div>
+                    <div class="data-row">
+                        <div class="data-label">Search Type:</div>
+                        <div class="data-value">Vin Search</div>
+                    </div>
+                    <div class="data-row">
+                        <div class="data-label">Search Date:</div>
+                        <div class="data-value">08 May 2025, 06:53:43 AM</div>
+                    </div>
+                </div>
+                
+                <div class="report-section">
+                    <h2 class="section-title">Vehicle Information</h2>
+                    <table class="data-table">
+                        <tr>
+                            <th colspan="2">Vehicle Details</th>
+                        </tr>
+                        <tr>
+                            <td class="data-label">VIN:</td>
+                            <td>SALWA2KE7FA512832</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Make:</td>
+                            <td>Land Rover</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Model:</td>
+                            <td>Range Rover Sport</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Year:</td>
+                            <td>2015</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Color:</td>
+                            <td>White</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Engine Number:</td>
+                            <td>123456789</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Registration Number:</td>
+                            <td>ABC123</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Registration State:</td>
+                            <td>NSW</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Registration Expiry:</td>
+                            <td>2023-12-31</td>
+                        </tr>
+                        <tr>
+                            <td class="data-label">Status:</td>
+                            <td class="status-registered">REGISTERED</td>
+                        </tr>
+                    </table>
+                </div>
+                    <div class="report-section">
+                        <h2 class="section-title">Security Interests</h2>
+                        <table class="data-table">
+                            <tr>
+                                <th>Registration Number</th>
+                                <th>Registration Date</th>
+                                <th>Secured Party</th>
+                                <th>Grantor</th>
+                                <th>Collateral Description</th>
+                                <th>Status</th>
+                            </tr>
+                                <tr>
+                                    <td>201901010001</td>
+                                    <td>2019-01-01</td>
+                                    <td>SAMPLE BANK LTD</td>
+                                    <td>SAMPLE OWNER</td>
+                                    <td>MOTOR VEHICLE</td>
+                                    <td class="status-current">CURRENT</td>
+                                </tr>
+                        </table>
+                    </div>
+                <div class="report-section">
+                    <h2 class="section-title">What This Means</h2>
+                    <p>This report provides information about the vehicle and any security interests registered against it in the Personal Property Securities Register (PPSR).</p>
+                    
+                    <p><strong>Security Interest:</strong> A security interest is a legal right granted by a debtor to a creditor over the debtor's property. In the context of vehicles, this typically means the vehicle is being used as collateral for a loan.</p>
+                    
+                    <p><strong>Status:</strong></p>
+                    <ul>
+                        <li><strong>REGISTERED:</strong> The vehicle is registered in the PPSR.</li>
+                        <li><strong>CURRENT:</strong> The security interest is currently active.</li>
+                        <li><strong>EXPIRED:</strong> The security interest has expired and is no longer active.</li>
+                    </ul>
+                </div>
+                
+                <div class="disclaimer">
+                    <p><strong>Disclaimer:</strong> This report is based on information provided by the Personal Property Securities Register (PPSR) at the time of the search. While every effort is made to ensure the accuracy of this report, we cannot guarantee that all information is complete, current, or accurate. This report should be used as a guide only and should not be relied upon as a substitute for professional advice. Always consult with a legal professional before making decisions based on this report.</p>
+                </div>
+                
+                <div class="report-footer">
+                    <p>© 2025 PPSR Security Check. All rights reserved.</p>
+                    <p>Report ID: 4-20250508065343</p>
+                </div>
+                
+                <div class="no-print" style="margin-top: 20px; text-align: center;">
+                    <button onclick="window.print()" style="padding: 10px 20px; background-color: #0056b3; color: white; border: none; border-radius: 4px; cursor: pointer;">Print Report</button>
+                    <a href="index.php?page=dashboard" style="display: inline-block; margin-left: 10px; padding: 10px 20px; background-color: #6c757d; color: white; text-decoration: none; border-radius: 4px;">Back to Dashboard</a>
+                </div>
+            </div>
+        </body>
+        </html>

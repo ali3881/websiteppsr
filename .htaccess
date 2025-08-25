@@ -1,0 +1,53 @@
+#Created By
+# Dated
+# Purpose: HTACCESS
+# Project: Help Desk
+# Denying Directory Access
+
+RewriteEngine on
+
+# Home --------------------------------------------------------
+RewriteRule ^home$ index.php?page=Home&page=Home [QSA,NC,L]
+RewriteRule ^$ index.php?page=Home&page=Home [QSA,NC,L]
+# ----------------------------------------------------
+# Login --------------------------------------------------------
+RewriteRule ^login$ index.php?page=Login&page=Login [QSA,NC,L]
+# ----------------------------------------------------
+# About --------------------------------------------------------
+RewriteRule ^about$ index.php?page=About&page=About [QSA,NC,L]
+# ----------------------------------------------------
+# Blog --------------------------------------------------------
+RewriteRule ^blog$ index.php?page=Blog&page=Blog [QSA,NC,L]
+# ----------------------------------------------------
+# Cars --------------------------------------------------------
+RewriteRule ^cars$ index.php?page=Cars&page=Cars [QSA,NC,L]
+# ----------------------------------------------------
+# Contact --------------------------------------------------------
+RewriteRule ^contact$ index.php?page=Contact&page=Contact [QSA,NC,L]
+# ----------------------------------------------------
+# Feature --------------------------------------------------------
+RewriteRule ^feature$ index.php?page=Feature&page=Feature [QSA,NC,L]
+# ----------------------------------------------------
+# Service --------------------------------------------------------
+RewriteRule ^service$ index.php?page=Service&page=Service [QSA,NC,L]
+# ----------------------------------------------------
+# Team --------------------------------------------------------
+RewriteRule ^team$ index.php?page=Team&page=Team [QSA,NC,L]
+# ----------------------------------------------------
+# Testimonial --------------------------------------------------------
+RewriteRule ^testimonial$ index.php?page=Testimonial&page=Testimonial [QSA,NC,L]
+# ----------------------------------------------------
+# Payment --------------------------------------------------------
+RewriteRule ^payment$ index.php?page=Payment&page=Payment [QSA,NC,L]
+# ----------------------------------------------------
+# Signup --------------------------------------------------------
+RewriteRule ^signup$ index.php?page=Signup&page=Signup [QSA,NC,L]
+# ----------------------------------------------------
+# Thankyou --------------------------------------------------------
+RewriteRule ^thankyou$ index.php?page=Thankyou&page=Thankyou [QSA,NC,L]
+# ----------------------------------------------------
+
+
+
+
+php_flag output_buffering on

@@ -1,0 +1,34 @@
+[04-Jun-2025 17:42:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/ppsrsecuritychec/public_html/admin.ppsrsecuritycheck.com.au/env/main_config.php:2
+Stack trace:
+#0 /home/ppsrsecuritychec/public_html/admin.ppsrsecuritycheck.com.au/env/main_config.php(2): mysqli_connect()
+#1 /home/ppsrsecuritychec/public_html/admin.ppsrsecuritycheck.com.au/index.php(11): include_once('/home/ppsrsecur...')
+#2 {main}
+  thrown in /home/ppsrsecuritychec/public_html/admin.ppsrsecuritycheck.com.au/env/main_config.php on line 2
+[02-Jul-2025 19:49:31 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ppsrsecuritychec/public_html/controller/Thankyou.php on line 3
+[02-Jul-2025 19:50:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ppsrsecuritychec/public_html/controller/Thankyou.php on line 3
+[03-Jul-2025 08:11:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/ppsrsecuritychec/public_html/env/main_config.php:2
+Stack trace:
+#0 /home/ppsrsecuritychec/public_html/env/main_config.php(2): mysqli_connect()
+#1 /home/ppsrsecuritychec/public_html/index.php(11): include_once('/home/ppsrsecur...')
+#2 {main}
+  thrown in /home/ppsrsecuritychec/public_html/env/main_config.php on line 2
+[03-Jul-2025 08:11:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/ppsrsecuritychec/public_html/env/main_config.php:2
+Stack trace:
+#0 /home/ppsrsecuritychec/public_html/env/main_config.php(2): mysqli_connect()
+#1 /home/ppsrsecuritychec/public_html/index.php(11): include_once('/home/ppsrsecur...')
+#2 {main}
+  thrown in /home/ppsrsecuritychec/public_html/env/main_config.php on line 2
+[03-Jul-2025 08:11:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/ppsrsecuritychec/public_html/env/main_config.php:2
+Stack trace:
+#0 /home/ppsrsecuritychec/public_html/env/main_config.php(2): mysqli_connect()
+#1 /home/ppsrsecuritychec/public_html/index.php(11): include_once('/home/ppsrsecur...')
+#2 {main}
+  thrown in /home/ppsrsecuritychec/public_html/env/main_config.php on line 2
+[03-Jul-2025 08:11:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No such file or directory in /home/ppsrsecuritychec/public_html/env/main_config.php:2
+Stack trace:
+#0 /home/ppsrsecuritychec/public_html/env/main_config.php(2): mysqli_connect()
+#1 /home/ppsrsecuritychec/public_html/index.php(11): include_once('/home/ppsrsecur...')
+#2 {main}
+  thrown in /home/ppsrsecuritychec/public_html/env/main_config.php on line 2
+[22-Jul-2025 04:49:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ppsrsecuritychec/public_html/controller/Thankyou.php on line 3
+[22-Jul-2025 04:49:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/ppsrsecuritychec/public_html/controller/Thankyou.php on line 3
